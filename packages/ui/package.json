@@ -1,0 +1,17 @@
+{
+  "name": "@openfit/ui",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./src/index.tsx",
+  "types": "./src/index.tsx",
+  "dependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.2"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}
